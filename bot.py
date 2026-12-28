@@ -4,7 +4,7 @@ from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-TOKEN = "ضع_التوكن_الجديد_هنا"
+TOKEN =TOKEN = "9003118560:AAG4TPpJs9l2kZykWYbCYIpaYa3ECt5QafM"
 ADMIN_ID = 8534615690
 
 bot = Bot(token=TOKEN)
